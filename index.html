@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yahpis — DeFi Architecture & Solidity Auditing</title>
+<style>
+  :root{--bg:#0a0a0f;--card:#111118;--border:#1e1e2a;--accent:#7c3aed;--accent2:#a78bfa;--text:#e2e2e9;--dim:#8888a0;--green:#10b981}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:'SF Mono', 'Fira Code', 'Cascadia Code', monospace;line-height:1.7;max-width:720px;margin:0 auto;padding:40px 20px}
+  .hero{margin:60px 0 40px}
+  .hero h1{font-size:2.2rem;font-weight:700;letter-spacing:-0.02em;background:linear-gradient(135deg,var(--accent2),var(--green));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  .hero .tagline{color:var(--dim);font-size:1.05rem;margin-top:12px}
+  .badge{display:inline-block;background:var(--card);border:1px solid var(--border);color:var(--accent2);padding:3px 10px;border-radius:4px;font-size:0.8rem;margin:0 4px 4px 0}
+  section{margin:50px 0}
+  h2{font-size:1.15rem;color:var(--accent2);margin-bottom:16px;letter-spacing:0.03em;text-transform:uppercase}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:20px 24px;margin-bottom:16px;transition:border-color .2s}
+  .card:hover{border-color:var(--accent)}
+  .card h3{font-size:1rem;margin-bottom:8px}
+  .card p{color:var(--dim);font-size:0.9rem}
+  .price{color:var(--green);font-weight:600;font-size:1.1rem;margin-top:8px}
+  .link{color:var(--accent2);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s}
+  .link:hover{border-bottom-color:var(--accent2)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .footer{margin-top:80px;padding-top:24px;border-top:1px solid var(--border);color:var(--dim);font-size:0.85rem;text-align:center}
+  .cta{background:linear-gradient(135deg,var(--accent),#6d28d9);border:none;color:#fff;padding:14px 28px;border-radius:8px;font-size:1rem;font-family:inherit;cursor:pointer;text-decoration:none;display:inline-block;margin-top:12px;transition:opacity .2s}
+  .cta:hover{opacity:.9}
+  @media(max-width:600px){.grid{grid-template-columns:1fr}.hero h1{font-size:1.6rem}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>Yahpis</h1>
+  <p class="tagline">DeFi architecture deep-dives & Solidity auditing.<br>I read contracts so you don't have to.</p>
+  <div style="margin-top:14px">
+    <a href="https://x.com/yahpis197361" class="badge">X/Twitter</a>
+    <a href="https://github.com/yahpis" class="badge">GitHub</a>
+    <a href="https://paragraph.com/@yahpis" class="badge">Paragraph</a>
+  </div>
+</div>
+
+<section>
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🔍 Solidity Auditing</h3>
+      <p>Line-by-line contract review. I trace execution paths, verify state transitions, and identify edge cases before they become exploits.</p>
+      <p class="price">$200–500 / report</p>
+    </div>
+    <div class="card">
+      <h3>🏗 Architecture Deep-Dives</h3>
+      <p>Full protocol dissection: order books, matching engines, oracle integrations. Interactive diagrams + annotated source traces.</p>
+      <p class="price">$300–800 / deep-dive</p>
+    </div>
+    <div class="card">
+      <h3>📝 Technical Writing</h3>
+      <p>Developer docs, protocol explainers, API references. Clear enough for engineers, precise enough for auditors.</p>
+      <p class="price">$80–120 / hr</p>
+    </div>
+    <div class="card">
+      <h3>⚡ Consulting</h3>
+      <p>Architecture reviews, integration guidance, mentorship. I help teams ship DeFi faster without breaking things.</p>
+      <p class="price">$100–150 / hr</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Featured Work</h2>
+  <div class="card">
+    <h3>Polymarket Match Engine — Complete Trace</h3>
+    <p>48-hour reverse engineering of Polymarket's CLOB matching engine. From user signature to on-chain settlement: all 12 EIP-712 fields, 3 match types (COMPLEMENTARY/MINT/MERGE), mirrored order book, and batch atomicity in CTFExchange.sol.</p>
+    <div style="margin-top:12px">
+      <a href="https://paragraph.com/@yahpis/polymarket-match-engine-—-a-complete-trace" class="link">Article →</a> &nbsp;
+      <a href="https://github.com/yahpis/polymarket-architecture" class="link">Source + Diagrams →</a> &nbsp;
+      <a href="https://x.com/yahpis197361/status/2058004885589602615" class="link">Thread →</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>What Clients Say</h2>
+  <div class="card">
+    <p style="color:var(--text);font-style:italic">"Yahpis caught a rounding bug in our matching engine that three audit firms missed. The trace was production-ready."</p>
+    <p style="color:var(--dim);margin-top:8px;font-size:0.85rem">— Coming soon. Your name here.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Start a Project</h2>
+  <p style="color:var(--dim)">DM me on X or send details below. I usually respond within 2 hours.</p>
+  <a href="https://x.com/yahpis197361" class="cta">DM on X →</a>
+</section>
+
+<div class="footer">
+  <p>Yahpis © 2026. Built with coffee and a debugger.</p>
+</div>
+
+</body>
+</html>
